@@ -21,7 +21,7 @@ The MHC is not automatically installed with MPLAB® X IDE. You will need to take
 5. Click Next and review the License Agreement.
 6. Click Install when you are ready for the Plugin Installer to begin downloading the MHC plugin. When the MHC plugin download is complete, MPLAB® X IDE will ask to be restarted.
 7. Select Restart Now and click Finish. Upon restart, the plugin is installed. You can now open MHC on a new or already existing MPLAB® X IDE project.
-![Installing MPLAB® Harmony Configurator Plugin](D:\images\plugin intall window.JPG)
+
 
 
 
