@@ -1,10 +1,27 @@
 # Introduction
-Initial Framework Downloader is based on Java Swing with monolithic thread. This software design brought many feedbacks in term of lengthy downloads due to queued process instead of parallel (multithread).
+Initial Framework Downloader is based on Java Swing with monolithic thread. This software design brought many feedback in term of lengthy downloads due to queued process instead of parallel (multithread).
 
 The purpose of Content Manager is to move to Java FX with multithread processing.
 
-Second important issue to solve is the time spent on checkout 'ing the git repositories. Framework Downloader is using Eclipse JGit involving lot of very lengthy Java file operations.
+Content Manager will see the use of a native network based service built upon libgit2. The UI will transfer the requests to this service and display the status.
 
-Content Manager v1.0.0 will use same JGit Java library but implement the multithreaded process.
+# Installation
+## Method 1 : Plugin Installation
+The MHC is available as a plugin extension to the MPLAB® X IDE and as a standalone Java application for use with other tool suites (see here for details). Regardless which form you choose, there are some prerequisites that you must have installed first. Additionally, you will need to have a supported 32-bit MCU board on which to program, run, and debug your application.
+### Prerequisites for MHC use as an MPLAB® X IDE Plugin
+* Install the MPLAB® X IDE, available from www.microchip.com/mplab.
+* Install the XC32 C/C++ compiler for support of all Microchip 32-bit MCUs, available from www.microchip.com/xc32.
+### Installing MPLAB® Harmony Configurator from the Microchip Plugins Update Center
+The MHC is not automatically installed with MPLAB® X IDE. You will need to take additional steps to download and install it through Microchip Plugins Update Center:
+### Steps
+1. Open the MPLAB® X IDE.
+2. In the top-level menu, select to Tools > Plugins.
+3. In the Plugins window, select the Available Plugins tab.
+4. Select MPLAB® Harmony Configurator 3 from the list of available plugins and click the Install button. The Plugin Installer opens.
+5. Click Next and review the License Agreement.
+6. Click Install when you are ready for the Plugin Installer to begin downloading the MHC plugin. When the MHC plugin download is complete, MPLAB® X IDE will ask to be restarted.
+7. Select Restart Now and click Finish. Upon restart, the plugin is installed. You can now open MHC on a new or already existing MPLAB® X IDE project.
+![Installing MPLAB® Harmony Configurator Plugin](D:\images\plugin intall window.JPG)
 
-Content Manager v1.1.0 will see the use of a native network based service built upon libgit2. The UI will transfer the requests to this service and display the status.
+
+
